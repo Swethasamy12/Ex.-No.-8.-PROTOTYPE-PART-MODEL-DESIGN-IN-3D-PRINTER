@@ -1,6 +1,6 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 11/11/2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -46,9 +46,12 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="1919" height="1079" alt="ultimaker cura" src="https://github.com/user-attachments/assets/e0c77274-ba84-49e6-a931-b04b0bf85e80" />
+<img width="1919" height="1079" alt="autodesk" src="https://github.com/user-attachments/assets/932452de-7041-48eb-b1c8-3d99b8ed6fec" />
+<img width="1920" height="692" alt="rendered image" src="https://github.com/user-attachments/assets/3ebe2897-b485-4f0a-b39e-5fd982a01d1f" />
 
-### Name:
-### Register Number:
+### Name:SWETHA C
+### Register Number:212224230283
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
